@@ -26,7 +26,7 @@ ADMIN_CHAT_ID = os.getenv("ADMIN_CHAT_ID", "").strip()
 DATES = {
     "science": {
         "name": "🧪 Science Centre Singapore",
-        "hint": "Touch things, press buttons and activate brain cells.",
+        "hint": "Nearby us! Boleh touch2 things, press buttons and activate brain cells.",
         "url": "https://www.science.edu.sg/",
         "reveal": (
             "🧪 *Science Centre Singapore*\n\n"
@@ -36,12 +36,12 @@ DATES = {
     },
     "imba": {
         "name": "🎬 IMBA Theatre",
-        "hint": "Immersive art, huge visuals and main-character energy.",
+        "hint": "MBS area; Immersive art, huge visuals and main-character energy.",
         "url": "https://www.gardensbythebay.com.sg/en/things-to-do/imba-theatre.html",
         "reveal": (
             "🎬 *IMBA Theatre*\n\n"
             "Big immersive visuals, art, storytelling and a very valid excuse for "
-            "Ayang and me to stare at pretty things together."
+            "kiteorang to stare2 at pretty things together."
         ),
     },
     "minecraft": {
@@ -50,8 +50,8 @@ DATES = {
         "url": "https://www.minecraftexperience.com/singapore/",
         "reveal": (
             "⛏️ *Minecraft Experience: Villager Rescue*\n\n"
-            "Sayang, the villagers apparently need us. We have to explore, complete "
-            "a mission and hopefully not embarrass ourselves in front of block people."
+            "Boleh pretend2 we the heroes and the villagers need us. We explore, complete "
+            "a mission."
         ),
     },
     "exploria": {
@@ -61,7 +61,7 @@ DATES = {
         "reveal": (
             "🌿 *Exploria @ Mandai*\n\n"
             "Immersive digital nature worlds, strange environments and us exploring "
-            "the planet without actually having to fight Singapore weather."
+            "the planet all in comfy air-con."
         ),
     },
     "coach": {
@@ -70,8 +70,7 @@ DATES = {
         "url": "https://singapore.coach.com/coach-coffee-shop",
         "reveal": (
             "☕ *The Coach Coffee Shop @ Resorts World Sentosa*\n\n"
-            "Coffee, sweet treats, cute photos and quality Sayang time. "
-            "Very low risk of me falling into the sea."
+            "Coffee, sweet treats, cute photos and quality Ayang time. "
         ),
     },
     "framed": {
@@ -80,8 +79,8 @@ DATES = {
         "url": "https://www.nationalgallery.sg/sg/en/workshops/framed-a-murder-mystery-at-national-gallery-singapore.html",
         "reveal": (
             "🕵️ *FRAMED: A Murder Mystery @ National Gallery Singapore*\n\n"
-            "We have been accused of a crime. Very rude. We now have to solve clues, "
-            "clear our names and find out which one of us is actually useful under pressure."
+            "Kiteorang have been accused of a crime. Macam sial. So now we have to solve clues, "
+            "and clear our names."
         ),
     },
     "hydrodash": {
@@ -90,8 +89,8 @@ DATES = {
         "url": "https://www.thepalawansentosa.com/hydrodash/",
         "reveal": (
             "🌊 *HydroDash @ Sentosa*\n\n"
-            "A floating obstacle course, water, falling down and me absolutely "
-            "using Ayang as a stability aid."
+            "A floating obstacle course, water (syg nye fav), falling down and me absolutely "
+            "wearing three life jackets."
         ),
     },
 }
@@ -101,41 +100,40 @@ QUESTIONS = [
     {
         "text": (
             "💌 *Question 1/5*\n\n"
-            "Tomorrow's date needs a genre. What are we starring in?"
+            "Sayaang I figured I make it handy dandy bot to help us decide besok where to go and what to do hehe. So what do you feel like doing?"
         ),
         "answers": [
-            ("🧠 Two geniuses doing important research", {"science": 3, "framed": 1}),
-            ("🎮 Side quest with questionable competence", {"minecraft": 3, "exploria": 1}),
-            ("🎬 Pretty visuals, minimal suffering", {"imba": 3, "coach": 1}),
+            ("🧠 Two engineers doing important research", {"science": 3, "framed": 1}),
+            ("🎮 Side game quest with questionable competence", {"minecraft": 3, "exploria": 1}),
+            ("🎬 Pretty visuals, minimal suffering, amek gambar vibes", {"imba": 3, "coach": 1}),
             ("🕵️ Crime. Clues. Allegations.", {"framed": 4}),
-            ("🌊 Physical comedy, but we're the victims", {"hydrodash": 4}),
-            ("☕ Soft-life episode", {"coach": 4}),
-            ("🌿 David Attenborough but make it digital", {"exploria": 4}),
+            ("🌊 Ombak rindu bcs I rindu you, but ya ombak and waves", {"hydrodash": 4}),
+            ("☕ Chill2 but bougee a bit gitu", {"coach": 4}),
+            ("🌿 David Attenborough but make it digital gtu", {"exploria": 4}),
         ],
     },
     {
         "text": (
             "💌 *Question 2/5*\n\n"
-            "Pick tomorrow's unofficial dress code.\n\n"
-            "_Hint: one option may involve getting VERY wet 👀_"
+            "Esok you nak pakai outfit ape? Mcm lawa2 or casual2 gtu?\n\n"
+            "_Hint: one option may involve getting VERY wet_"
         ),
         "answers": [
-            ("👟 Comfy shoes. We may have a mission.", {"minecraft": 2, "exploria": 2, "science": 1, "framed": 1}),
-            ("✨ Cute enough for photos", {"coach": 3, "imba": 2, "framed": 1}),
+            ("👟 Comfy walking shoes. We may have a mission.", {"minecraft": 2, "exploria": 2, "science": 1, "framed": 1}),
+            ("✨ Cute enough for photos gitu", {"coach": 3, "imba": 2, "framed": 1}),
             ("🩳 Clothes I am willing to sacrifice to water", {"hydrodash": 5}),
-            ("🧥 AIR-CON IS MY LOVE LANGUAGE", {"imba": 2, "exploria": 2, "science": 2}),
+            ("🧥 AYANG NAK AIRCON? Actually the rest also mostly air-con la but this one rly rly aircon kot.", {"imba": 2, "exploria": 2, "science": 2}),
         ],
     },
     {
         "text": (
             "💌 *Question 3/5*\n\n"
-            "A mysterious stranger gives us ONE objective. Which one are you accepting?\n\n"
-            "_These are suspiciously specific for no reason._"
+            "Ade weirdo asked us for ONE objective. Which one you nak?\n\n"
         ),
         "answers": [
             ("🔬 Touch everything until science happens", {"science": 5}),
             ("🖼️ Enter another world without leaving SG", {"imba": 4, "exploria": 1}),
-            ("⛏️ Please. The square villagers need us.", {"minecraft": 5}),
+            ("⛏️ Please. The minecraft villagers need us.", {"minecraft": 5}),
             ("🦖 Explore weird worlds without becoming mosquito food", {"exploria": 5}),
             ("🍰 Investigate coffee and desserts thoroughly", {"coach": 5}),
             ("🔎 Clear our names by solving suspicious clues", {"framed": 5}),
@@ -145,7 +143,7 @@ QUESTIONS = [
     {
         "text": (
             "💌 *Question 4/5*\n\n"
-            "How much energy are you donating to this relationship tomorrow? 😌"
+            "How much energy are you willing to output to this relationship tomorrow? 😌"
         ),
         "answers": [
             ("🛋️ 20% — I love you from a seated position", {"coach": 3, "imba": 2}),
@@ -158,7 +156,7 @@ QUESTIONS = [
         "text": (
             "💌 *FINAL QUESTION*\n\n"
             "What would make you say:\n"
-            "“okay wait this is actually cute”?"
+            "“okay wait this one actually cute”?"
         ),
         "answers": [
             ("😂 We spend half the date laughing at each other", {"hydrodash": 3, "minecraft": 2, "science": 1}),
@@ -170,12 +168,11 @@ QUESTIONS = [
     },
 ]
 
-
 def main_menu():
     return InlineKeyboardMarkup([
-        [InlineKeyboardButton("💘 Find our date", callback_data="start_quiz")],
+        [InlineKeyboardButton("💘 Let's pick our date", callback_data="start_quiz")],
         [InlineKeyboardButton("👀 See all choices", callback_data="all_ideas")],
-        [InlineKeyboardButton("✍️ I already have an idea", callback_data="custom_idea")],
+        [InlineKeyboardButton("✍️ I got my own idea (choose this if u tak nak any of the ideas haha)", callback_data="custom_idea")],
     ])
 
 
@@ -190,11 +187,11 @@ def result_keyboard(date_id):
     date = DATES[date_id]
     return InlineKeyboardMarkup([
         [InlineKeyboardButton("🔗 See this date", url=date["url"])],
-        [InlineKeyboardButton("💖 Ayang chooses this", callback_data=f"accept:{date_id}")],
-        [InlineKeyboardButton("👀 See all other choices", callback_data="all_ideas")],
-        [InlineKeyboardButton("✍️ Ayang has his own idea", callback_data="custom_idea")],
+        [InlineKeyboardButton("💖 I choose this one LESGO", callback_data=f"accept:{date_id}")],
+        [InlineKeyboardButton("👀 See the other choices", callback_data="all_ideas")],
+        [InlineKeyboardButton("✍️ Ayang ada idea sendiri? Pick this", callback_data="custom_idea")],
         [InlineKeyboardButton("🎲 Reroll result", callback_data="reroll")],
-        [InlineKeyboardButton("🔁 Retake quiz", callback_data="start_quiz")],
+        [InlineKeyboardButton("🔁 Redo the quiz", callback_data="start_quiz")],
     ])
 
 
@@ -206,8 +203,8 @@ def browse_keyboard():
         ])
 
     rows += [
-        [InlineKeyboardButton("✍️ I have my own idea", callback_data="custom_idea")],
-        [InlineKeyboardButton("🔁 Take the quiz", callback_data="start_quiz")],
+        [InlineKeyboardButton("✍️ Ayang ada idea sendiri? Pick this", callback_data="custom_idea")],
+        [InlineKeyboardButton("🔁 Do the quiz", callback_data="start_quiz")],
     ]
     return InlineKeyboardMarkup(rows)
 
@@ -232,13 +229,11 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
     context.user_data.clear()
 
     text = (
-        "💕 *THE EXTREMELY SCIENTIFIC DATE DECISION MACHINE™*\n\n"
-        f"Hello {PARTNER_NAME} 😌\n\n"
-        "You have been selected for a highly confidential experiment to determine "
-        "what we should do tomorrow.\n\n"
-        "There are no wrong answers.\n"
-        "There are, however, answers I may judge you for.\n\n"
-        "What would Ayang like to do?"
+        "💕\n\n"
+        f"Hi {PARTNER_NAME} 😌\n\n"
+        "Ayang have been chosen to do this quiz to determine"
+        "what we gon do tomorrow.\n\n"
+        "Sooooo, Ayang nak buat apa?"
     )
 
     await update.message.reply_text(
@@ -329,14 +324,14 @@ async def reveal_result(query, context):
     date = DATES[winner]
 
     text = (
-        "🔬 *ANALYSING AYANG'S ANSWERS...*\n"
+        "🔬 *ANALYSING YOUR ANSWER...*\n"
         "██████████ 100%\n\n"
-        "💘 *THE DATE MACHINE HAS SPOKEN*\n\n"
+        "💘 *RESULTS*\n\n"
         f"{date['reveal']}\n\n"
         f"💭 _{date['hint']}_\n\n"
-        "But the machine recognises that Sayang has free will 😔\n\n"
-        "You can open the link, see every other option, reroll, "
-        "or tell me what you actually want to do."
+        "Eh but of course you boleh choose something else tkpe je hehe\n\n"
+        "Ayang boleh open the links, tengok pilihan lain, reroll, "
+        "atau just let me know apa yang you actually nak buat."
     )
 
     await query.edit_message_text(
@@ -348,7 +343,7 @@ async def reveal_result(query, context):
 
 async def reroll(update: Update, context: ContextTypes.DEFAULT_TYPE):
     query = update.callback_query
-    await query.answer("The machine is reconsidering your life choices…")
+    await query.answer("Rethinking balik your life choices...")
 
     ranking = context.user_data.get("ranking")
     if not ranking:
@@ -362,10 +357,10 @@ async def reroll(update: Update, context: ContextTypes.DEFAULT_TYPE):
     date = DATES[date_id]
 
     text = (
-        "🎲 *FINE. THE MACHINE HAS BEEN BRIBED.*\n\n"
+        "🎲 *OKAY FINE. WE CUBE TRY YG THIS.*\n\n"
         f"{date['reveal']}\n\n"
         f"💭 _{date['hint']}_\n\n"
-        "Better, Ayang? 👀"
+        "Yang ni better tak, Ayang? 👀"
     )
 
     await query.edit_message_text(
@@ -377,7 +372,7 @@ async def reroll(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
 async def accept(update: Update, context: ContextTypes.DEFAULT_TYPE):
     query = update.callback_query
-    await query.answer("DATE LOCKED IN 💘")
+    await query.answer("LESGOOOOOOO 💘")
 
     _, date_id = query.data.split(":", 1)
     date = DATES[date_id]
@@ -391,25 +386,25 @@ async def accept(update: Update, context: ContextTypes.DEFAULT_TYPE):
             "💘 *AYANG PICKED A DATE*\n\n"
             f"👤 {person}\n"
             f"💖 {date['name']}\n\n"
-            "The Date Planning Committee has received the decision."
+            "Your sayang has received the results and will proceed with planning for tomorrow. So ayang just relax2 je."
         ),
     )
 
     text = (
-        "💖 *DATE LOCKED IN*\n\n"
+        "💖 *LESGOOOOOOOO*\n\n"
         f"{date['name']}\n\n"
-        "Okay Sayanggg 😌💘\n"
-        "Choice received by the Date Planning Committee.\n\n"
-        "You may now relax while I pretend this entire system was necessary."
+        "Okay Sayaaaaaanggg \n"
+        "Your syg has received your answer.\n\n"
+        "Now ayang just sit back and relax ok and tmr we happy2 go out."
     )
 
     await query.edit_message_text(
         text,
         parse_mode="Markdown",
         reply_markup=InlineKeyboardMarkup([
-            [InlineKeyboardButton("🔗 View the date", url=date["url"])],
-            [InlineKeyboardButton("👀 Wait, show me the others", callback_data="all_ideas")],
-            [InlineKeyboardButton("✍️ Actually I have another idea", callback_data="custom_idea")],
+            [InlineKeyboardButton("🔗 Tengok date ni", url=date["url"])],
+            [InlineKeyboardButton("👀 Eh wait, tengok yang lain", callback_data="all_ideas")],
+            [InlineKeyboardButton("✍️ Actually I ada idea lain", callback_data="custom_idea")],
         ]),
     )
 
@@ -419,9 +414,9 @@ async def show_all(update: Update, context: ContextTypes.DEFAULT_TYPE):
     await query.answer()
 
     lines = [
-        "👀 *THE NOT-SO-SECRET DATE MENU*",
+        "*THE NOT-SO-SECRET DATE MENU*",
         "",
-        "Tap any one to see what it actually is:",
+        "Choose any one to see the details:",
         "",
     ]
 
@@ -430,7 +425,7 @@ async def show_all(update: Update, context: ContextTypes.DEFAULT_TYPE):
         lines.append(f"_{date['hint']}_")
         lines.append("")
 
-    lines.append("None of these? Ayang can submit his own proposal 😌")
+    lines.append("Do any of these not interest you? Ayang boleh submit idea you jugak if have hehe")
 
     await query.edit_message_text(
         "\n".join(lines),
@@ -449,7 +444,7 @@ async def details(update: Update, context: ContextTypes.DEFAULT_TYPE):
     text = (
         f"{date['reveal']}\n\n"
         f"💭 _{date['hint']}_\n\n"
-        "Interested, Sayang?"
+        "Macam mana, Sayang? Nak tak?"
     )
 
     await query.edit_message_text(
@@ -457,9 +452,9 @@ async def details(update: Update, context: ContextTypes.DEFAULT_TYPE):
         parse_mode="Markdown",
         reply_markup=InlineKeyboardMarkup([
             [InlineKeyboardButton("🔗 Open official page", url=date["url"])],
-            [InlineKeyboardButton("💖 Choose this", callback_data=f"accept:{date_id}")],
-            [InlineKeyboardButton("⬅️ Back to all choices", callback_data="all_ideas")],
-            [InlineKeyboardButton("✍️ I have my own idea", callback_data="custom_idea")],
+            [InlineKeyboardButton("💖 I want this", callback_data=f"accept:{date_id}")],
+            [InlineKeyboardButton("⬅️ Go back to all choicec", callback_data="all_ideas")],
+            [InlineKeyboardButton("✍️ I got other ideas", callback_data="custom_idea")],
         ]),
     )
 
@@ -473,14 +468,12 @@ async def custom_idea(update: Update, context: ContextTypes.DEFAULT_TYPE):
     await query.edit_message_text(
         (
             "✍️ *OOOO AYANG HAS HIS OWN IDEA 👀*\n\n"
-            "Okay Sayang, tell me what you wanna do instead.\n\n"
-            "It can be a place, activity, food, combination of things, "
-            "or literally whatever you're feeling.\n\n"
-            "Just type your idea below ↓"
+            "Okay Sayang, just let me know je you nak buat ape.\n\n"
+            "Type je idea below ↓"
         ),
         parse_mode="Markdown",
         reply_markup=InlineKeyboardMarkup([
-            [InlineKeyboardButton("❌ Never mind", callback_data="all_ideas")]
+            [InlineKeyboardButton("❌ Takpe uh tak jadi", callback_data="all_ideas")]
         ]),
     )
 
@@ -506,7 +499,7 @@ async def receive_custom_idea(update: Update, context: ContextTypes.DEFAULT_TYPE
             "📝 *AYANG SUBMITTED HIS OWN DATE IDEA*\n\n"
             f"👤 {person}\n\n"
             f"💡 {idea}\n\n"
-            "Please forward this proposal to the Date Planning Committee immediately."
+            "Will forward to your man (hopefully)."
         ),
     )
 
@@ -522,8 +515,8 @@ async def receive_custom_idea(update: Update, context: ContextTypes.DEFAULT_TYPE
             "📝 *AYANG HAS SUBMITTED A PROPOSAL*\n\n"
             f"💡 _{idea}_\n\n"
             f"{admin_note}\n\n"
-            "Your submission will be reviewed with extreme seriousness "
-            "and absolutely no bias whatsoever 💘"
+            "Your submission will be reviewed with consideration "
+            "and absolutely no bias whatsoever"
         ),
         parse_mode="Markdown",
         reply_markup=InlineKeyboardMarkup([
