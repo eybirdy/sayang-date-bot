@@ -122,7 +122,7 @@ QUESTIONS = [
             ("👟 Comfy walking shoes. We may have a mission.", {"minecraft": 2, "exploria": 2, "science": 1, "framed": 1}),
             ("✨ Cute enough for photos gitu", {"coach": 3, "imba": 2, "framed": 1}),
             ("🩳 Clothes I am willing to sacrifice to water", {"hydrodash": 5}),
-            ("🧥 AYANG NAK AIRCON? Actually the rest also mostly air-con la but this one rly rly aircon kot.", {"imba": 2, "exploria": 2, "science": 2}),
+            ("🧥 Aircon sejokk.", {"imba": 2, "exploria": 2, "science": 2}),
         ],
     },
     {
@@ -172,7 +172,7 @@ def main_menu():
     return InlineKeyboardMarkup([
         [InlineKeyboardButton("💘 Let's pick our date", callback_data="start_quiz")],
         [InlineKeyboardButton("👀 See all choices", callback_data="all_ideas")],
-        [InlineKeyboardButton("✍️ I got my own idea (choose this if u tak nak any of the ideas haha)", callback_data="custom_idea")],
+        [InlineKeyboardButton("✍️ I got my own idea (choose this if u dowan any of the ideas)", callback_data="custom_idea")],
     ])
 
 
@@ -231,7 +231,7 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
     text = (
         "💕\n\n"
         f"Hi {PARTNER_NAME} 😌\n\n"
-        "Ayang have been chosen to do this quiz to determine"
+        "Ayang have been chosen to do this quiz to determine "
         "what we gon do tomorrow.\n\n"
         "Sooooo, Ayang nak buat apa?"
     )
